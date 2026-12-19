@@ -1,5 +1,5 @@
 {
-  "lastSyncAt": "2026-12-18T01:05:11.015Z",
+  "lastSyncAt": "2026-12-19T00:58:32.061Z",
   "subjects": [
     {
       "id": 554779,
@@ -9,9 +9,9 @@
       "airDate": "2026-10-03",
       "totalEpisodes": 16,
       "rating": {
-        "score": 7.8,
-        "rank": 395,
-        "total": 4433
+        "score": 7.9,
+        "rank": 367,
+        "total": 4410
       },
       "collectionType": 3,
       "epStatus": 8,
@@ -26,9 +26,9 @@
       "airDate": "2026-10-01",
       "totalEpisodes": 14,
       "rating": {
-        "score": 6.7,
-        "rank": 4210,
-        "total": 3460
+        "score": 6.6,
+        "rank": 4538,
+        "total": 4023
       },
       "collectionType": 3,
       "epStatus": 2,
@@ -44,8 +44,8 @@
       "totalEpisodes": 10,
       "rating": {
         "score": 7.7,
-        "rank": 535,
-        "total": 20003
+        "rank": 533,
+        "total": 20001
       },
       "collectionType": 3,
       "epStatus": 7,
@@ -62,7 +62,7 @@
       "rating": {
         "score": 8.1,
         "rank": 153,
-        "total": 34094
+        "total": 34083
       },
       "collectionType": 3,
       "epStatus": 4,
@@ -79,7 +79,7 @@
       "rating": {
         "score": 6.3,
         "rank": 6686,
-        "total": 20983
+        "total": 20977
       },
       "collectionType": 3,
       "epStatus": 0,
@@ -95,8 +95,8 @@
       "totalEpisodes": 12,
       "rating": {
         "score": 7.8,
-        "rank": 391,
-        "total": 16570
+        "rank": 390,
+        "total": 16572
       },
       "collectionType": 3,
       "epStatus": 2,
@@ -113,7 +113,7 @@
       "rating": {
         "score": 8,
         "rank": 265,
-        "total": 29372
+        "total": 29359
       },
       "collectionType": 3,
       "epStatus": 2,
@@ -129,8 +129,8 @@
       "totalEpisodes": 25,
       "rating": {
         "score": 6.3,
-        "rank": 6303,
-        "total": 5750
+        "rank": 6292,
+        "total": 5748
       },
       "collectionType": 3,
       "epStatus": 7,
@@ -146,8 +146,8 @@
       "totalEpisodes": 12,
       "rating": {
         "score": 7.4,
-        "rank": 1063,
-        "total": 12320
+        "rank": 1071,
+        "total": 12312
       },
       "collectionType": 3,
       "epStatus": 0,
@@ -164,7 +164,7 @@
       "rating": {
         "score": 6.6,
         "rank": 4778,
-        "total": 8115
+        "total": 8109
       },
       "collectionType": 3,
       "epStatus": 3,
@@ -181,7 +181,7 @@
       "rating": {
         "score": 8.4,
         "rank": 55,
-        "total": 25845
+        "total": 25829
       },
       "collectionType": 3,
       "epStatus": 1,
@@ -197,8 +197,8 @@
       "totalEpisodes": 35,
       "rating": {
         "score": 7.4,
-        "rank": 1230,
-        "total": 11554
+        "rank": 1229,
+        "total": 11545
       },
       "collectionType": 3,
       "epStatus": 3,
@@ -214,8 +214,8 @@
       "totalEpisodes": 4,
       "rating": {
         "score": 6.9,
-        "rank": 3205,
-        "total": 3002
+        "rank": 3200,
+        "total": 3001
       },
       "collectionType": 2,
       "epStatus": 4,
@@ -231,8 +231,8 @@
       "totalEpisodes": 13,
       "rating": {
         "score": 7,
-        "rank": 2765,
-        "total": 8882
+        "rank": 2767,
+        "total": 8880
       },
       "collectionType": 2,
       "epStatus": 12,
@@ -248,8 +248,8 @@
       "totalEpisodes": 13,
       "rating": {
         "score": 7,
-        "rank": 2469,
-        "total": 13765
+        "rank": 2468,
+        "total": 13756
       },
       "collectionType": 2,
       "epStatus": 0,
@@ -265,8 +265,8 @@
       "totalEpisodes": 13,
       "rating": {
         "score": 7.5,
-        "rank": 836,
-        "total": 10407
+        "rank": 832,
+        "total": 10391
       },
       "collectionType": 2,
       "epStatus": 12,
@@ -283,7 +283,7 @@
       "rating": {
         "score": 7.1,
         "rank": 2355,
-        "total": 4894
+        "total": 4879
       },
       "collectionType": 2,
       "epStatus": 12,
@@ -299,8 +299,8 @@
       "totalEpisodes": 26,
       "rating": {
         "score": 7.5,
-        "rank": 1007,
-        "total": 25515
+        "rank": 1008,
+        "total": 25513
       },
       "collectionType": 2,
       "epStatus": 25,
@@ -316,8 +316,8 @@
       "totalEpisodes": 20,
       "rating": {
         "score": 7.1,
-        "rank": 2312,
-        "total": 11920
+        "rank": 2314,
+        "total": 11907
       },
       "collectionType": 2,
       "epStatus": 20,
@@ -333,8 +333,8 @@
       "totalEpisodes": 10,
       "rating": {
         "score": 7.7,
-        "rank": 547,
-        "total": 24459
+        "rank": 546,
+        "total": 24457
       },
       "collectionType": 2,
       "epStatus": 10,
@@ -350,8 +350,8 @@
       "totalEpisodes": 23,
       "rating": {
         "score": 6.5,
-        "rank": 5254,
-        "total": 17806
+        "rank": 5252,
+        "total": 17803
       },
       "collectionType": 2,
       "epStatus": 22,
@@ -367,8 +367,8 @@
       "totalEpisodes": 28,
       "rating": {
         "score": 8,
-        "rank": 224,
-        "total": 20753
+        "rank": 226,
+        "total": 20736
       },
       "collectionType": 2,
       "epStatus": 28,
@@ -385,7 +385,7 @@
       "rating": {
         "score": 8.3,
         "rank": 101,
-        "total": 31717
+        "total": 31709
       },
       "collectionType": 2,
       "epStatus": 14,
@@ -402,7 +402,7 @@
       "rating": {
         "score": 7.5,
         "rank": 830,
-        "total": 27988
+        "total": 27976
       },
       "collectionType": 2,
       "epStatus": 0,
@@ -418,8 +418,8 @@
       "totalEpisodes": 12,
       "rating": {
         "score": 7.4,
-        "rank": 1055,
-        "total": 7500
+        "rank": 1054,
+        "total": 7492
       },
       "collectionType": 2,
       "epStatus": 9,
@@ -436,7 +436,7 @@
       "rating": {
         "score": 8,
         "rank": 246,
-        "total": 24348
+        "total": 24340
       },
       "collectionType": 2,
       "epStatus": 0,
@@ -453,7 +453,7 @@
       "rating": {
         "score": 7.9,
         "rank": 285,
-        "total": 32617
+        "total": 32612
       },
       "collectionType": 2,
       "epStatus": 13,
@@ -469,8 +469,8 @@
       "totalEpisodes": 12,
       "rating": {
         "score": 7.3,
-        "rank": 1449,
-        "total": 11262
+        "rank": 1450,
+        "total": 11261
       },
       "collectionType": 2,
       "epStatus": 12,
@@ -486,8 +486,8 @@
       "totalEpisodes": 14,
       "rating": {
         "score": 7.4,
-        "rank": 1191,
-        "total": 7631
+        "rank": 1192,
+        "total": 7628
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -503,8 +503,8 @@
       "totalEpisodes": 18,
       "rating": {
         "score": 7.8,
-        "rank": 453,
-        "total": 26509
+        "rank": 454,
+        "total": 26507
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -521,7 +521,7 @@
       "rating": {
         "score": 8.4,
         "rank": 74,
-        "total": 29217
+        "total": 29214
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -538,7 +538,7 @@
       "rating": {
         "score": 8.4,
         "rank": 72,
-        "total": 42003
+        "total": 41994
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -554,8 +554,8 @@
       "totalEpisodes": 13,
       "rating": {
         "score": 7.4,
-        "rank": 1054,
-        "total": 16787
+        "rank": 1057,
+        "total": 16784
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -572,7 +572,7 @@
       "rating": {
         "score": 8.2,
         "rank": 143,
-        "total": 9564
+        "total": 9559
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -589,7 +589,7 @@
       "rating": {
         "score": 8.4,
         "rank": 59,
-        "total": 25733
+        "total": 25734
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -606,7 +606,7 @@
       "rating": {
         "score": 8.7,
         "rank": 17,
-        "total": 25238
+        "total": 25226
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -623,7 +623,7 @@
       "rating": {
         "score": 8,
         "rank": 254,
-        "total": 28601
+        "total": 28596
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -640,7 +640,7 @@
       "rating": {
         "score": 7.9,
         "rank": 324,
-        "total": 19139
+        "total": 19134
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -656,8 +656,8 @@
       "totalEpisodes": 13,
       "rating": {
         "score": 6.7,
-        "rank": 4215,
-        "total": 16317
+        "rank": 4211,
+        "total": 16316
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -673,8 +673,8 @@
       "totalEpisodes": 12,
       "rating": {
         "score": 7.1,
-        "rank": 2285,
-        "total": 2851
+        "rank": 2280,
+        "total": 2844
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -690,8 +690,8 @@
       "totalEpisodes": 25,
       "rating": {
         "score": 7.1,
-        "rank": 2057,
-        "total": 9797
+        "rank": 2073,
+        "total": 9787
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -707,8 +707,8 @@
       "totalEpisodes": 13,
       "rating": {
         "score": 7,
-        "rank": 2526,
-        "total": 13305
+        "rank": 2527,
+        "total": 13287
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -724,8 +724,8 @@
       "totalEpisodes": 14,
       "rating": {
         "score": 7.6,
-        "rank": 777,
-        "total": 23242
+        "rank": 775,
+        "total": 23234
       },
       "collectionType": 1,
       "epStatus": 0,
