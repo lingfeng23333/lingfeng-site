@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Header from "@/components/Header";
+import SiteFrame from "@/components/SiteFrame";
 import Footer from "@/components/Footer";
-import Wallpaper from "@/components/Wallpaper";
 
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "").replace(/\/+$/, "");
 const ogImage = `${siteUrl}/og.png`;
@@ -32,19 +31,9 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="zh-CN" className="h-full antialiased">
+    <html lang="zh-CN" data-scroll-behavior="smooth" className="h-full antialiased">
       <body className="relative flex min-h-full flex-col">
-        <script
-          dangerouslySetInnerHTML={{
-            __html: "document.documentElement.classList.add('js');",
-          }}
-        />
-        <Wallpaper />
-        <Header />
-        <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8 sm:px-6">
-          {children}
-        </main>
-        <Footer />
+        <SiteFrame footer={<Footer />}>{children}</SiteFrame>
       </body>
     </html>
   );

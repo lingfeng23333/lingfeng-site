@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
-const nav = [
+export const nav = [
   { href: "/", label: "首页" },
   { href: "/blog", label: "博客" },
   { href: "/bangumi", label: "追番" },

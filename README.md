@@ -4,9 +4,9 @@
 
 ## 功能
 
-- 追番页：在看 / 看过 / 想看，进度条，来自 Bangumi 自动同步
+- 追番页：海报墙与时间线，支持中日文搜索、按状态筛选、排序和随机抽番
 - 番剧详情：简介、评分、标签、分集列表，每集可挂感想文章
-- 反向同步：在番剧详情页点「标记已看」会实时写回 Bangumi
+- 反向同步：配置编辑密钥后，站长可在分集旁点击编辑，输入密钥并确认写回 Bangumi
 - 统计与成就：周/月/年汇总、趋势图、27 个成就和趣味记录
 - 资源库：站内长篇阅读（已收录 Re:Zero 雷姆 IF 线）
 - 博客：Markdown 写作，frontmatter 里填 `subject_id + ep` 即成为分集感想
@@ -47,7 +47,7 @@ summary: 失去一切的少年和眼中只有少年的少女。
 
 ## 自动同步
 
-`scripts/sync-bangumi.ts` 负责拉取数据，写入 `data/bangumi/`。本地执行：
+`scripts/sync-bangumi.ts` 负责拉取数据，写入 `data/bangumi/` 和 `public/covers/`。本地执行：
 
 ```bash
 npm run sync
@@ -64,7 +64,7 @@ npm run sync
    - `NEXT_PUBLIC_SITE_URL`：正式域名
    - `BANGUMI_TOKEN`：同上
    - `WALLPAPER_API`（可选）：自定义随机壁纸源
-   - `SITE_EDIT_SECRET`（可选）：给「标记已看」接口加简单鉴权
+   - `SITE_EDIT_SECRET`（可选）：站长编辑密钥，未设置时本站只读，可在 Bangumi 管理进度
 4. 之后每次 `git push` 会自动触发同步 + 重新构建；GitHub Actions 每天也会自动同步一次。
 
 ## 目录

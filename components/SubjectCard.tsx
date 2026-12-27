@@ -17,6 +17,7 @@ export default function SubjectCard({
       <div className="relative aspect-[3/4] w-full overflow-hidden bg-paper-200">
         <CoverImage
           src={subject.cover}
+          fallbackSrc={subject.coverRemote}
           alt={subject.nameCn || subject.name}
           className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
         />

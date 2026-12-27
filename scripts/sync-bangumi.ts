@@ -41,6 +41,7 @@ function toSummary(subject: Subject): SubjectSummary {
     name: subject.name,
     nameCn: subject.nameCn,
     cover: subject.cover,
+    coverRemote: subject.coverRemote,
     airDate: subject.airDate,
     totalEpisodes: subject.totalEpisodes,
     rating: subject.rating,
@@ -76,6 +77,7 @@ async function downloadCover(
       signal: AbortSignal.timeout(20000),
     });
     if (!res.ok) return null;
+    if (!res.headers.get("content-type")?.startsWith("image/")) return null;
     const buf = Buffer.from(await res.arrayBuffer());
     if (buf.length < 1000) return null;
 
@@ -134,7 +136,7 @@ async function main() {
         coverRemote: remoteCover || undefined,
         airDate: detail.date || c.subject.date,
         totalEpisodes:
-          detail.total_episodes ?? detail.eps ?? c.subject.total_episodes ?? c.subject.eps ?? 0,
+          episodes.length || detail.eps || detail.total_episodes || c.subject.eps || c.subject.total_episodes || 0,
         rating: {
           score: detail.rating?.score,
           rank: detail.rating?.rank,
