@@ -1,34 +1,36 @@
 {
-  "lastSyncAt": "2026-12-27T01:06:27.245Z",
+  "lastSyncAt": "2026-12-28T01:49:59.790Z",
   "subjects": [
     {
       "id": 554779,
       "name": "生徒会にも穴はある！",
       "nameCn": "学生会也有洞！",
       "cover": "/covers/554779.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/17/c7/554779_oPitO.jpg",
       "airDate": "2026-10-03",
-      "totalEpisodes": 16,
+      "totalEpisodes": 12,
       "rating": {
-        "score": 7.9,
-        "rank": 356,
-        "total": 4970
+        "score": 7.8,
+        "rank": 400,
+        "total": 6304
       },
       "collectionType": 3,
-      "epStatus": 8,
+      "epStatus": 9,
       "rate": 8,
-      "updatedAt": "2026-12-07T16:51:37+08:00"
+      "updatedAt": "2026-12-27T14:50:59+08:00"
     },
     {
       "id": 622288,
       "name": "FX戦士くるみちゃん",
       "nameCn": "FX战士久留美",
       "cover": "/covers/622288.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/d3/99/622288_nmbC3.jpg",
       "airDate": "2026-10-01",
-      "totalEpisodes": 14,
+      "totalEpisodes": 12,
       "rating": {
         "score": 6.5,
-        "rank": 5133,
-        "total": 5628
+        "rank": 5179,
+        "total": 5792
       },
       "collectionType": 3,
       "epStatus": 2,
@@ -40,12 +42,13 @@
       "name": "この素晴らしい世界に祝福を！2",
       "nameCn": "为美好的世界献上祝福！ 第二季",
       "cover": "/covers/174043.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/53/e6/174043_Mt8Xb.jpg",
       "airDate": "2017-01-11",
       "totalEpisodes": 10,
       "rating": {
         "score": 7.7,
         "rank": 533,
-        "total": 20050
+        "total": 20055
       },
       "collectionType": 3,
       "epStatus": 7,
@@ -57,12 +60,13 @@
       "name": "氷菓",
       "nameCn": "冰菓",
       "cover": "/covers/27364.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/cd/38/27364_1ZFmr.jpg",
       "airDate": "2012-04-22",
-      "totalEpisodes": 26,
+      "totalEpisodes": 22,
       "rating": {
         "score": 8.1,
         "rank": 153,
-        "total": 34132
+        "total": 34142
       },
       "collectionType": 3,
       "epStatus": 4,
@@ -74,12 +78,13 @@
       "name": "リコリス・リコイル",
       "nameCn": "莉可丽丝",
       "cover": "/covers/364450.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/65/19/364450_xx2zx.jpg",
       "airDate": "2022-07-02",
-      "totalEpisodes": 16,
+      "totalEpisodes": 13,
       "rating": {
         "score": 6.3,
-        "rank": 6681,
-        "total": 21018
+        "rank": 6687,
+        "total": 21023
       },
       "collectionType": 3,
       "epStatus": 0,
@@ -91,12 +96,13 @@
       "name": "僕の心のヤバイやつ",
       "nameCn": "我心里危险的东西",
       "cover": "/covers/394260.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/01/ee/394260_VMqvV.jpg",
       "airDate": "2023-04-01",
       "totalEpisodes": 12,
       "rating": {
         "score": 7.8,
-        "rank": 390,
-        "total": 16615
+        "rank": 391,
+        "total": 16621
       },
       "collectionType": 3,
       "epStatus": 2,
@@ -108,12 +114,13 @@
       "name": "負けヒロインが多すぎる！",
       "nameCn": "败犬女主太多了！",
       "cover": "/covers/464376.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/e4/dc/464376_NsZRw.jpg",
       "airDate": "2024-07-13",
       "totalEpisodes": 12,
       "rating": {
         "score": 8,
         "rank": 263,
-        "total": 29453
+        "total": 29462
       },
       "collectionType": 3,
       "epStatus": 2,
@@ -125,12 +132,13 @@
       "name": "チ。 ―地球の運動について―",
       "nameCn": "地。 ―关于地球的运动―",
       "cover": "/covers/389156.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/5f/84/389156_J4gqQ.jpg",
       "airDate": "2024-10-05",
       "totalEpisodes": 25,
       "rating": {
         "score": 6.4,
-        "rank": 6284,
-        "total": 5770
+        "rank": 6286,
+        "total": 5773
       },
       "collectionType": 3,
       "epStatus": 7,
@@ -142,12 +150,13 @@
       "name": "わたしが恋人になれるわけないじゃん、ムリムリ！（※ムリじゃなかった!?）",
       "nameCn": "我们不可能成为恋人！绝对不行。 (※似乎可行？)",
       "cover": "/covers/524707.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/ae/03/524707_1quxk.jpg",
       "airDate": "2025-07-07",
       "totalEpisodes": 12,
       "rating": {
         "score": 7.4,
-        "rank": 1073,
-        "total": 12354
+        "rank": 1072,
+        "total": 12359
       },
       "collectionType": 3,
       "epStatus": 0,
@@ -159,12 +168,13 @@
       "name": "終末トレインどこへいく？",
       "nameCn": "末日列车去哪里？",
       "cover": "/covers/404809.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/96/6c/404809_H2HnH.jpg",
       "airDate": "2024-04-01",
-      "totalEpisodes": 13,
+      "totalEpisodes": 12,
       "rating": {
         "score": 6.6,
-        "rank": 4776,
-        "total": 8118
+        "rank": 4777,
+        "total": 8119
       },
       "collectionType": 3,
       "epStatus": 3,
@@ -176,12 +186,13 @@
       "name": "けいおん！！",
       "nameCn": "轻音少女 第二季",
       "cover": "/covers/3774.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/73/f1/3774_hs9Fr.jpg",
       "airDate": "2010-04-06",
-      "totalEpisodes": 27,
+      "totalEpisodes": 26,
       "rating": {
         "score": 8.4,
         "rank": 55,
-        "total": 25880
+        "total": 25891
       },
       "collectionType": 3,
       "epStatus": 1,
@@ -193,12 +204,13 @@
       "name": "よふかしのうた",
       "nameCn": "彻夜之歌",
       "cover": "/covers/356774.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/dd/cd/356774_zOW55.jpg",
       "airDate": "2022-07-07",
-      "totalEpisodes": 35,
+      "totalEpisodes": 13,
       "rating": {
         "score": 7.4,
-        "rank": 1232,
-        "total": 11570
+        "rank": 1233,
+        "total": 11577
       },
       "collectionType": 3,
       "epStatus": 3,
@@ -210,12 +222,13 @@
       "name": "ニセコイ OAD",
       "nameCn": "伪恋 OAD",
       "cover": "/covers/104196.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/2d/bb/104196_mIzDE.jpg",
       "airDate": "2014-10-03",
       "totalEpisodes": 4,
       "rating": {
         "score": 6.9,
-        "rank": 3202,
-        "total": 3010
+        "rank": 3205,
+        "total": 3013
       },
       "collectionType": 2,
       "epStatus": 4,
@@ -227,12 +240,13 @@
       "name": "ニセコイ:",
       "nameCn": "伪恋:",
       "cover": "/covers/114758.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/22/cd/114758_27XTt.jpg",
       "airDate": "2015-04-10",
-      "totalEpisodes": 13,
+      "totalEpisodes": 12,
       "rating": {
         "score": 7,
-        "rank": 2764,
-        "total": 8908
+        "rank": 2766,
+        "total": 8915
       },
       "collectionType": 2,
       "epStatus": 12,
@@ -244,12 +258,13 @@
       "name": "魔法少女にあこがれて",
       "nameCn": "梦想成为魔法少女",
       "cover": "/covers/424663.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/96/d1/424663_mM5GN.jpg",
       "airDate": "2024-01-03",
       "totalEpisodes": 13,
       "rating": {
         "score": 7,
-        "rank": 2466,
-        "total": 13786
+        "rank": 2468,
+        "total": 13793
       },
       "collectionType": 2,
       "epStatus": 0,
@@ -261,12 +276,13 @@
       "name": "ヤニねこ",
       "nameCn": "尼古喵喵",
       "cover": "/covers/622206.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/6a/b3/622206_dpWcC.jpg",
       "airDate": "2026-07-02",
-      "totalEpisodes": 13,
+      "totalEpisodes": 12,
       "rating": {
         "score": 7.5,
-        "rank": 840,
-        "total": 10563
+        "rank": 842,
+        "total": 10599
       },
       "collectionType": 2,
       "epStatus": 12,
@@ -278,12 +294,13 @@
       "name": "女神『異世界転生何になりたいですか』俺「勇者の肋骨で」",
       "nameCn": "女神“异世界转生想成为什么”我“勇者的肋骨”",
       "cover": "/covers/623854.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/c4/47/623854_02HSu.jpg",
       "airDate": "2026-04-07",
       "totalEpisodes": 12,
       "rating": {
         "score": 7.1,
-        "rank": 2358,
-        "total": 4908
+        "rank": 2361,
+        "total": 4917
       },
       "collectionType": 2,
       "epStatus": 12,
@@ -295,12 +312,13 @@
       "name": "Re:ゼロから始める異世界生活",
       "nameCn": "Re：从零开始的异世界生活",
       "cover": "/covers/140001.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/cb/78/140001_Ew1mo.jpg",
       "airDate": "2016-04-03",
-      "totalEpisodes": 26,
+      "totalEpisodes": 25,
       "rating": {
         "score": 7.5,
-        "rank": 1007,
-        "total": 25558
+        "rank": 1009,
+        "total": 25570
       },
       "collectionType": 2,
       "epStatus": 25,
@@ -312,12 +330,13 @@
       "name": "ニセコイ",
       "nameCn": "伪恋",
       "cover": "/covers/74628.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/98/71/74628_8HHlL.jpg",
       "airDate": "2014-01-11",
       "totalEpisodes": 20,
       "rating": {
         "score": 7.1,
-        "rank": 2313,
-        "total": 11935
+        "rank": 2314,
+        "total": 11941
       },
       "collectionType": 2,
       "epStatus": 20,
@@ -329,12 +348,13 @@
       "name": "この素晴らしい世界に祝福を！",
       "nameCn": "为美好的世界献上祝福！",
       "cover": "/covers/135275.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/56/de/135275_G3liq.jpg",
       "airDate": "2016-01-13",
       "totalEpisodes": 10,
       "rating": {
         "score": 7.7,
-        "rank": 544,
-        "total": 24514
+        "rank": 543,
+        "total": 24522
       },
       "collectionType": 2,
       "epStatus": 10,
@@ -346,12 +366,13 @@
       "name": "ギルティクラウン",
       "nameCn": "罪恶王冠",
       "cover": "/covers/18635.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/7d/4c/18635_71IIr.jpg",
       "airDate": "2011-10-13",
-      "totalEpisodes": 23,
+      "totalEpisodes": 22,
       "rating": {
         "score": 6.5,
-        "rank": 5257,
-        "total": 17829
+        "rank": 5260,
+        "total": 17834
       },
       "collectionType": 2,
       "epStatus": 22,
@@ -363,12 +384,13 @@
       "name": "涼宮ハルヒの憂鬱",
       "nameCn": "凉宫春日的忧郁 2009",
       "cover": "/covers/1606.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/49/5d/1606_64k44.jpg",
       "airDate": "2009-04-02",
       "totalEpisodes": 28,
       "rating": {
         "score": 8,
-        "rank": 224,
-        "total": 20773
+        "rank": 225,
+        "total": 20780
       },
       "collectionType": 2,
       "epStatus": 28,
@@ -380,12 +402,13 @@
       "name": "けいおん！",
       "nameCn": "轻音少女",
       "cover": "/covers/1424.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/48/9d/1424_q8FMQ.jpg",
       "airDate": "2009-04-02",
-      "totalEpisodes": 14,
+      "totalEpisodes": 13,
       "rating": {
         "score": 8.3,
         "rank": 100,
-        "total": 31777
+        "total": 31792
       },
       "collectionType": 2,
       "epStatus": 14,
@@ -397,12 +420,13 @@
       "name": "あの日見た花の名前を僕達はまだ知らない。",
       "nameCn": "我们仍未知道那天所看见的花的名字。",
       "cover": "/covers/10440.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/6c/e8/10440_8HP6O.jpg",
       "airDate": "2011-04-14",
-      "totalEpisodes": 12,
+      "totalEpisodes": 11,
       "rating": {
         "score": 7.5,
-        "rank": 834,
-        "total": 28019
+        "rank": 833,
+        "total": 28028
       },
       "collectionType": 2,
       "epStatus": 0,
@@ -414,12 +438,13 @@
       "name": "君のことが大大大大大好きな100人の彼女 第2期",
       "nameCn": "超超超超超喜欢你的100个女朋友 第二季",
       "cover": "/covers/471793.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/1d/bd/471793_nQ5TT.jpg",
       "airDate": "2025-01-12",
       "totalEpisodes": 12,
       "rating": {
         "score": 7.4,
-        "rank": 1054,
-        "total": 7519
+        "rank": 1056,
+        "total": 7525
       },
       "collectionType": 2,
       "epStatus": 9,
@@ -431,12 +456,13 @@
       "name": "四月は君の嘘",
       "nameCn": "四月是你的谎言",
       "cover": "/covers/100444.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/ec/c7/100444_yGsJZ.jpg",
       "airDate": "2014-10-09",
       "totalEpisodes": 22,
       "rating": {
         "score": 8,
-        "rank": 247,
-        "total": 24381
+        "rank": 246,
+        "total": 24390
       },
       "collectionType": 2,
       "epStatus": 0,
@@ -448,12 +474,13 @@
       "name": "BanG Dream! It's MyGO!!!!!",
       "nameCn": "",
       "cover": "/covers/428735.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/e7/a7/428735_1v11n.jpg",
       "airDate": "2023-06-29",
-      "totalEpisodes": 14,
+      "totalEpisodes": 13,
       "rating": {
         "score": 7.9,
         "rank": 284,
-        "total": 32679
+        "total": 32691
       },
       "collectionType": 2,
       "epStatus": 13,
@@ -465,12 +492,13 @@
       "name": "君のことが大大大大大好きな100人の彼女",
       "nameCn": "超超超超超喜欢你的100个女朋友",
       "cover": "/covers/424379.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/37/03/424379_UfMuk.jpg",
       "airDate": "2023-10-08",
       "totalEpisodes": 12,
       "rating": {
         "score": 7.3,
         "rank": 1451,
-        "total": 11288
+        "total": 11294
       },
       "collectionType": 2,
       "epStatus": 12,
@@ -482,12 +510,13 @@
       "name": "Just Because!",
       "nameCn": "",
       "cover": "/covers/212278.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/cf/9d/212278_zwYLL.jpg",
       "airDate": "2017-10-05",
-      "totalEpisodes": 14,
+      "totalEpisodes": 12,
       "rating": {
         "score": 7.4,
-        "rank": 1193,
-        "total": 7644
+        "rank": 1194,
+        "total": 7647
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -499,12 +528,13 @@
       "name": "ノーゲーム・ノーライフ",
       "nameCn": "游戏人生",
       "cover": "/covers/79227.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/54/bd/79227_052R3.jpg",
       "airDate": "2014-04-09",
-      "totalEpisodes": 18,
+      "totalEpisodes": 12,
       "rating": {
         "score": 7.8,
-        "rank": 450,
-        "total": 26557
+        "rank": 451,
+        "total": 26564
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -516,12 +546,13 @@
       "name": "CLANNAD -クラナド-",
       "nameCn": "CLANNAD",
       "cover": "/covers/51.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/28/38/51_6PN42.jpg",
       "airDate": "2007-10-04",
-      "totalEpisodes": 23,
+      "totalEpisodes": 22,
       "rating": {
         "score": 8.4,
         "rank": 74,
-        "total": 29266
+        "total": 29273
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -533,12 +564,13 @@
       "name": "ぼっち・ざ・ろっく！",
       "nameCn": "孤独摇滚！",
       "cover": "/covers/328609.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/e2/e7/328609_2EHLJ.jpg",
       "airDate": "2022-10-08",
-      "totalEpisodes": 16,
+      "totalEpisodes": 12,
       "rating": {
         "score": 8.4,
         "rank": 72,
-        "total": 42097
+        "total": 42106
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -550,12 +582,13 @@
       "name": "Re:ゼロから始める異世界生活 2nd season",
       "nameCn": "Re：从零开始的异世界生活 第二季",
       "cover": "/covers/278826.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/16/79/278826_w85gd.jpg",
       "airDate": "2020-07-08",
       "totalEpisodes": 13,
       "rating": {
         "score": 7.4,
         "rank": 1057,
-        "total": 16821
+        "total": 16833
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -567,12 +600,13 @@
       "name": "N・H・Kにようこそ！",
       "nameCn": "欢迎加入NHK！",
       "cover": "/covers/995.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/2b/ca/995_1FUkm.jpg",
       "airDate": "2006-07-09",
       "totalEpisodes": 24,
       "rating": {
         "score": 8.2,
         "rank": 143,
-        "total": 9595
+        "total": 9596
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -584,12 +618,13 @@
       "name": "化物語",
       "nameCn": "化物语",
       "cover": "/covers/1671.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/64/7c/1671_vQ2W9.jpg",
       "airDate": "2009-07-03",
-      "totalEpisodes": 16,
+      "totalEpisodes": 15,
       "rating": {
         "score": 8.4,
         "rank": 59,
-        "total": 25772
+        "total": 25780
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -601,12 +636,13 @@
       "name": "涼宮ハルヒの消失",
       "nameCn": "凉宫春日的消失",
       "cover": "/covers/3375.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/9b/9b/3375_33BCV.jpg",
       "airDate": "2010-02-06",
       "totalEpisodes": 1,
       "rating": {
         "score": 8.7,
         "rank": 16,
-        "total": 25267
+        "total": 25272
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -618,12 +654,13 @@
       "name": "とらドラ！",
       "nameCn": "龙与虎",
       "cover": "/covers/909.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/a4/30/909_e5zhk.jpg",
       "airDate": "2008-10-01",
-      "totalEpisodes": 26,
+      "totalEpisodes": 25,
       "rating": {
         "score": 8,
-        "rank": 255,
-        "total": 28651
+        "rank": 254,
+        "total": 28661
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -635,12 +672,13 @@
       "name": "ぐらんぶる",
       "nameCn": "碧蓝之海",
       "cover": "/covers/235130.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/1f/13/235130_suy3s.jpg",
       "airDate": "2018-07-13",
       "totalEpisodes": 12,
       "rating": {
         "score": 7.9,
         "rank": 322,
-        "total": 19182
+        "total": 19194
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -652,12 +690,13 @@
       "name": "デート・ア・ライブ",
       "nameCn": "约会大作战",
       "cover": "/covers/49131.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/99/08/49131_CIPjC.jpg",
       "airDate": "2013-04-05",
-      "totalEpisodes": 13,
+      "totalEpisodes": 12,
       "rating": {
         "score": 6.7,
-        "rank": 4209,
-        "total": 16346
+        "rank": 4211,
+        "total": 16352
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -669,12 +708,13 @@
       "name": "ポンコツ風紀委員とスカート丈が不適切なJKの話",
       "nameCn": "木头风纪委员和迷你裙JK的故事",
       "cover": "/covers/551123.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/68/ba/551123_IkXfk.jpg",
       "airDate": "2026-04-06",
       "totalEpisodes": 12,
       "rating": {
         "score": 7.1,
-        "rank": 2283,
-        "total": 2868
+        "rank": 2292,
+        "total": 2873
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -686,12 +726,13 @@
       "name": "上伊那ぼたん、酔へる姿は百合の花",
       "nameCn": "上伊那牡丹，酒醉身姿似百合花般",
       "cover": "/covers/543360.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/30/1b/543360_Ru78k.jpg",
       "airDate": "2026-04-10",
-      "totalEpisodes": 25,
+      "totalEpisodes": 12,
       "rating": {
         "score": 7.1,
-        "rank": 2057,
-        "total": 9861
+        "rank": 2058,
+        "total": 9879
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -703,12 +744,13 @@
       "name": "プラスティック・メモリーズ",
       "nameCn": "可塑性记忆",
       "cover": "/covers/114685.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/1d/08/114685_Ege3l.jpg",
       "airDate": "2015-04-04",
       "totalEpisodes": 13,
       "rating": {
         "score": 7,
         "rank": 2525,
-        "total": 13314
+        "total": 13319
       },
       "collectionType": 1,
       "epStatus": 0,
@@ -720,12 +762,13 @@
       "name": "ヴァイオレット・エヴァーガーデン",
       "nameCn": "紫罗兰永恒花园",
       "cover": "/covers/183878.jpg",
+      "coverRemote": "https://lain.bgm.tv/pic/cover/l/1e/e2/183878_Fef1o.jpg",
       "airDate": "2018-01-10",
-      "totalEpisodes": 14,
+      "totalEpisodes": 13,
       "rating": {
         "score": 7.6,
-        "rank": 776,
-        "total": 23281
+        "rank": 775,
+        "total": 23288
       },
       "collectionType": 1,
       "epStatus": 0,
